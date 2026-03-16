@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ASSAMPOL-2022-01",
+    "exam": "Assam Police",
+    "year": 2022,
+    "subject": "History",
+    "question_en": "In which year did the Battle of Saraighat take place?",
+    "question_as": "শৰাইঘাটৰ যুদ্ধ কিমান চনত হৈছিল?",
+    "options_en": ["1667", "1671", "1680", "1690"],
+    "options_as": ["১৬৬৭", "১৬৭১", "১৬৮০", "১৬৯০"],
+    "correct_index": 1,
+    "explanation_en": "The Battle of Saraighat took place in 1671.",
+    "explanation_as": "শৰাইঘাটৰ যুদ্ধ ১৬৭১ চনত হৈছিল।"
+  },
+  {
+    "id": "ASSAMPOL-2022-02",
+    "exam": "Assam Police",
+    "year": 2022,
+    "subject": "Geography",
+    "question_en": "Which is the smallest district of Assam by area?",
+    "question_as": "আয়তনৰ ভিত্তিত অসমৰ আটাইতকৈ সৰু জিলা কোনটো?",
+    "options_en": ["Hojai", "South Salmara", "Nalbari", "Kamrup Metro"],
+    "options_as": ["হোজাই", "দক্ষিণ শালমৰা", "নলবাৰী", "কামৰূপ মেট্ৰো"],
+    "correct_index": 3,
+    "explanation_en": "Kamrup Metro is the smallest district of Assam by area.",
+    "explanation_as": "আয়তনৰ ভিত্তিত কামৰূপ মেট্ৰো অসমৰ আটাইতকৈ সৰু জিলা।"
+  },
+  {
+    "id": "ASSAMPOL-2022-03",
+    "exam": "Assam Police",
+    "year": 2022,
+    "subject": "Polity",
+    "question_en": "Who is the head of the state government?",
+    "question_as": "এখন ৰাজ্য চৰকাৰৰ মুখ্য কোন?",
+    "options_en": ["Governor", "Chief Minister", "President", "Speaker"],
+    "options_as": ["ৰাজ্যপাল", "মুখ্যমন্ত্ৰী", "ৰাষ্ট্ৰপতি", "সভাপতি"],
+    "correct_index": 1,
+    "explanation_en": "The Chief Minister is the head of the state government.",
+    "explanation_as": "মুখ্যমন্ত্ৰী এখন ৰাজ্য চৰকাৰৰ মুখ্য।"
+  },
+  {
+    "id": "ASSAMPOL-2022-04",
+    "exam": "Assam Police",
+    "year": 2022,
+    "subject": "Math",
+    "question_en": "What is 30% of 150?",
+    "question_as": "১৫০ৰ ৩০% কিমান?",
+    "options_en": ["30", "40", "45", "50"],
+    "options_as": ["৩০", "৪০", "৪৫", "৫০"],
+    "correct_index": 2,
+    "explanation_en": "30% of 150 = 45.",
+    "explanation_as": "১৫০ৰ ৩০% = ৪৫।"
+  },
+  {
+    "id": "ASSAMPOL-2022-05",
+    "exam": "Assam Police",
+    "year": 2022,
+    "subject": "General Knowledge",
+    "question_en": "Which festival is known as the harvest festival of Assam?",
+    "question_as": "অসমৰ শস্য উৎসৱ কোনটো?",
+    "options_en": ["Bihu", "Durga Puja", "Diwali", "Holi"],
+    "options_as": ["বিহু", "দুৰ্গা পূজা", "দীপাৱলী", "হোলি"],
+    "correct_index": 0,
+    "explanation_en": "Bihu is the harvest festival of Assam.",
+    "explanation_as": "বিহু অসমৰ শস্য উৎসৱ।"
+  }
+]

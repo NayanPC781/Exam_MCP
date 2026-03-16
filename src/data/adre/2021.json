@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ADRE-2021-01",
+    "exam": "ADRE",
+    "year": 2021,
+    "subject": "History",
+    "question_en": "Who was the first Mughal emperor of India?",
+    "question_as": "ভাৰতৰ প্ৰথম মুঘল সম্ৰাট কোন আছিল?",
+    "options_en": ["Akbar", "Babur", "Humayun", "Shah Jahan"],
+    "options_as": ["আকবৰ", "বাবৰ", "হুমায়ুন", "শাহজাহান"],
+    "correct_index": 1,
+    "explanation_en": "Babur founded the Mughal Empire in 1526.",
+    "explanation_as": "বাবৰে ১৫২৬ চনত মুঘল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল।"
+  },
+  {
+    "id": "ADRE-2021-02",
+    "exam": "ADRE",
+    "year": 2021,
+    "subject": "Geography",
+    "question_en": "Which district is known as the Tea City of Assam?",
+    "question_as": "অসমৰ 'চাহ নগৰী' বুলি কোন জিলা পৰিচিত?",
+    "options_en": ["Dibrugarh", "Jorhat", "Tinsukia", "Golaghat"],
+    "options_as": ["ডিব্ৰুগড়", "যোৰহাট", "তিনিচুকীয়া", "গোলাঘাট"],
+    "correct_index": 0,
+    "explanation_en": "Dibrugarh is known as the Tea City of India.",
+    "explanation_as": "ডিব্ৰুগড় ভাৰতৰ চাহ নগৰী বুলি পৰিচিত।"
+  },
+  {
+    "id": "ADRE-2021-03",
+    "exam": "ADRE",
+    "year": 2021,
+    "subject": "Polity",
+    "question_en": "The President of India is elected for how many years?",
+    "question_as": "ভাৰতৰ ৰাষ্ট্ৰপতিক কিমান বছৰৰ বাবে নিৰ্বাচিত কৰা হয়?",
+    "options_en": ["4", "5", "6", "7"],
+    "options_as": ["৪", "৫", "৬", "৭"],
+    "correct_index": 1,
+    "explanation_en": "The President serves a term of 5 years.",
+    "explanation_as": "ৰাষ্ট্ৰপতি ৫ বছৰৰ বাবে নিৰ্বাচিত হয়।"
+  },
+  {
+    "id": "ADRE-2021-04",
+    "exam": "ADRE",
+    "year": 2021,
+    "subject": "",
+    "question_en": "What is 25% of 400?",
+    "question_as": "৪০০ৰ ২৫% কিমান?",
+    "options_en": ["50", "75", "100", "125"],
+    "options_as": ["৫০", "৭৫", "১০০", "১২৫"],
+    "correct_index": 2,
+    "explanation_en": "25% of 400 = 100.",
+    "explanation_as": "৪০০ৰ ২৫% = ১০০।"
+  },
+  {
+    "id": "ADRE-2021-05",
+    "exam": "ADRE",
+    "year": 2021,
+    "subject": "English",
+    "question_en": "Choose the antonym of 'Victory'.",
+    "question_as": "'Victory' শব্দটোৰ বিপৰীত শব্দ বাছক।",
+    "options_en": ["Win", "Success", "Defeat", "Triumph"],
+    "options_as": ["জয়", "সফলতা", "পৰাজয়", "বিজয়"],
+    "correct_index": 2,
+    "explanation_en": "The antonym of Victory is Defeat.",
+    "explanation_as": "'Victory' ৰ বিপৰীত শব্দ হৈছে 'Defeat'।"
+  }
+]

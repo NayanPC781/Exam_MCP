@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ASSAMPOL-2021-01",
+    "exam": "Assam Police",
+    "year": 2021,
+    "subject": "History",
+    "question_en": "Who defeated the Mughals in the Battle of Saraighat?",
+    "question_as": "শৰাইঘাটৰ যুদ্ধত মুঘলক কোনে পৰাস্ত কৰিছিল?",
+    "options_en": ["Sukaphaa", "Lachit Borphukan", "Rudra Singha", "Gopinath Bordoloi"],
+    "options_as": ["চুকাফা", "লাচিত বৰফুকন", "ৰুদ্ৰ সিংহ", "গোপীনাথ বৰদলৈ"],
+    "correct_index": 1,
+    "explanation_en": "Lachit Borphukan led the Ahoms to victory.",
+    "explanation_as": "লাচিত বৰফুকনে আহোম সেনাক নেতৃত্ব দি জয়লাভ কৰিছিল।"
+  },
+  {
+    "id": "ASSAMPOL-2021-02",
+    "exam": "Assam Police",
+    "year": 2021,
+    "subject": "Geography",
+    "question_en": "Manas National Park is located in which district?",
+    "question_as": "মানস ৰাষ্ট্ৰীয় উদ্যান কোন জিলাত অৱস্থিত?",
+    "options_en": ["Barpeta", "Goalpara", "Nalbari", "Darrang"],
+    "options_as": ["বৰপেটা", "গোৱালপাৰা", "নলবাৰী", "দৰং"],
+    "correct_index": 0,
+    "explanation_en": "Manas National Park is located in Barpeta district.",
+    "explanation_as": "মানস ৰাষ্ট্ৰীয় উদ্যান বৰপেটা জিলাত অৱস্থিত।"
+  },
+  {
+    "id": "ASSAMPOL-2021-03",
+    "exam": "Assam Police",
+    "year": 2021,
+    "subject": "Polity",
+    "question_en": "How many Fundamental Duties are there in the Indian Constitution?",
+    "question_as": "ভাৰতীয় সংবিধানত কিমানটা মৌলিক কৰ্তব্য আছে?",
+    "options_en": ["9", "10", "11", "12"],
+    "options_as": ["৯", "১০", "১১", "১২"],
+    "correct_index": 2,
+    "explanation_en": "There are 11 Fundamental Duties in the Indian Constitution.",
+    "explanation_as": "ভাৰতীয় সংবিধানত ১১টা মৌলিক কৰ্তব্য আছে।"
+  },
+  {
+    "id": "ASSAMPOL-2021-04",
+    "exam": "Assam Police",
+    "year": 2021,
+    "subject": "Math",
+    "question_en": "What is the value of 18 × 5?",
+    "question_as": "১৮ × ৫ কিমান?",
+    "options_en": ["80", "85", "90", "95"],
+    "options_as": ["৮০", "৮৫", "৯০", "৯৫"],
+    "correct_index": 2,
+    "explanation_en": "18 × 5 = 90.",
+    "explanation_as": "১৮ × ৫ = ৯০।"
+  },
+  {
+    "id": "ASSAMPOL-2021-05",
+    "exam": "Assam Police",
+    "year": 2021,
+    "subject": "General Knowledge",
+    "question_en": "Who was the first Chief Minister of Assam?",
+    "question_as": "অসমৰ প্ৰথম মুখ্যমন্ত্ৰী কোন আছিল?",
+    "options_en": ["Tarun Gogoi", "Gopinath Bordoloi", "Bimala Prasad Chaliha", "Hiteswar Saikia"],
+    "options_as": ["তৰুণ গগৈ", "গোপীনাথ বৰদলৈ", "বিমলা প্ৰসাদ চালিহা", "হিতেশ্বৰ শইকীয়া"],
+    "correct_index": 1,
+    "explanation_en": "Gopinath Bordoloi was the first Chief Minister of Assam.",
+    "explanation_as": "গোপীনাথ বৰদলৈ অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"
+  }
+]
